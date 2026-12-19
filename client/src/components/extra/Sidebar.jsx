@@ -42,10 +42,8 @@ const Sidebar = ({ open, setOpen }) => {
 
     return (
         <aside
-            className={`fixed top-16 left-0 z-40 md:z-20 h-[calc(100dvh-4rem)] w-64 overflow-y-auto bg-[#F6F3EE] text-stone-700
-            shadow-2xl md:shadow-none border-r border-stone-200/80
-            transition-transform duration-300 flex flex-col ${open ? "translate-x-0" : "-translate-x-full"} md:translate-x-0`}
-        >
+            className={`fixed top-16 left-0 z-40 md:z-20 h-[calc(100dvh-4rem)] w-64 overflow-y-auto bg-[#F6F3EE] text-stone-700 
+            shadow-2xl md:shadow-none transition-transform duration-300 flex flex-col ${open ? "translate-x-0" : "-translate-x-full"} md:translate-x-0`}>
             <div className="px-3.5 py-5">
                 {/* Role / Section Label */}
                 <div className="px-3 mb-3 flex items-center gap-2">
